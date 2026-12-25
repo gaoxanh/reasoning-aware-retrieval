@@ -1,0 +1,39 @@
+﻿# Secrets
+.env
+.env.*
+*_key_loader.bat
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Raw datasets and local data
+reteco_data/
+data/
+output/
+
+# Reproducible large artifacts
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+call
+
+# IDE
+.vscode/
+.idea/
+
+# Dense embedding intermediate checkpoints
+results/dense_biology/checkpoints/

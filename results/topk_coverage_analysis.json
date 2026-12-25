@@ -1,0 +1,51 @@
+[
+  {
+    "top_k": 1,
+    "queries_hit": 41,
+    "query_coverage": 0.3565217391304348,
+    "gold_found": 41,
+    "gold_recall": 0.20918367346938777
+  },
+  {
+    "top_k": 3,
+    "queries_hit": 63,
+    "query_coverage": 0.5478260869565217,
+    "gold_found": 80,
+    "gold_recall": 0.40816326530612246
+  },
+  {
+    "top_k": 5,
+    "queries_hit": 68,
+    "query_coverage": 0.591304347826087,
+    "gold_found": 92,
+    "gold_recall": 0.46938775510204084
+  },
+  {
+    "top_k": 10,
+    "queries_hit": 75,
+    "query_coverage": 0.6521739130434783,
+    "gold_found": 106,
+    "gold_recall": 0.5408163265306123
+  },
+  {
+    "top_k": 20,
+    "queries_hit": 84,
+    "query_coverage": 0.7304347826086957,
+    "gold_found": 126,
+    "gold_recall": 0.6428571428571429
+  },
+  {
+    "top_k": 50,
+    "queries_hit": 98,
+    "query_coverage": 0.8521739130434782,
+    "gold_found": 153,
+    "gold_recall": 0.7806122448979592
+  },
+  {
+    "top_k": 100,
+    "queries_hit": 105,
+    "query_coverage": 0.9130434782608695,
+    "gold_found": 164,
+    "gold_recall": 0.8367346938775511
+  }
+]

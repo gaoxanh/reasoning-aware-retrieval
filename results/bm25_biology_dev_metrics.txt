@@ -1,0 +1,817 @@
+BM25 BIOLOGY DEV EVALUATION
+============================================================
+
+MACRO-AVERAGED RESULTS
+nDCG@10        : 0.0433
+Recall@10      : 0.0870
+Recall@100     : 0.3205
+MRR            : 0.0552
+MAP            : 0.0356
+
+PER-QUERY RESULTS
+============================================================
+
+Query: 2_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 2_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 2_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 3_turn_1
+nDCG@10        : 0.3010
+Recall@10      : 1.0000
+Recall@100     : 1.0000
+MRR            : 0.1111
+MAP            : 0.1111
+
+Query: 3_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0200
+MAP            : 0.0200
+
+Query: 3_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0263
+MAP            : 0.0263
+
+Query: 3_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 3_turn_5
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 3_turn_6
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 3_turn_7
+nDCG@10        : 0.2891
+Recall@10      : 1.0000
+Recall@100     : 1.0000
+MRR            : 0.1000
+MAP            : 0.1000
+
+Query: 3_turn_8
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0294
+MAP            : 0.0294
+
+Query: 3_turn_9
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 3_turn_10
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 3_turn_11
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 5_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0556
+MAP            : 0.0611
+
+Query: 5_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 5_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.3333
+MRR            : 0.0667
+MAP            : 0.0222
+
+Query: 5_turn_4
+nDCG@10        : 0.6131
+Recall@10      : 0.5000
+Recall@100     : 1.0000
+MRR            : 1.0000
+MAP            : 0.5476
+
+Query: 6_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.2000
+MRR            : 0.0161
+MAP            : 0.0032
+
+Query: 6_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.2500
+MRR            : 0.0238
+MAP            : 0.0060
+
+Query: 6_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 6_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.4000
+MRR            : 0.0167
+MAP            : 0.0087
+
+Query: 6_turn_5
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 6_turn_6
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.2000
+MRR            : 0.0244
+MAP            : 0.0049
+
+Query: 7_turn_1
+nDCG@10        : 0.6131
+Recall@10      : 0.5000
+Recall@100     : 1.0000
+MRR            : 1.0000
+MAP            : 0.5714
+
+Query: 7_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0526
+MAP            : 0.0526
+
+Query: 7_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 10_turn_1
+nDCG@10        : 0.1846
+Recall@10      : 0.5000
+Recall@100     : 0.5000
+MRR            : 0.1111
+MAP            : 0.0556
+
+Query: 10_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0270
+MAP            : 0.0270
+
+Query: 10_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 11_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0714
+MAP            : 0.0714
+
+Query: 11_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0714
+MAP            : 0.0714
+
+Query: 11_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0667
+MAP            : 0.0667
+
+Query: 11_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 14_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 14_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 14_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 14_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 14_turn_5
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 14_turn_6
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.3333
+MRR            : 0.0154
+MAP            : 0.0051
+
+Query: 17_turn_1
+nDCG@10        : 0.1357
+Recall@10      : 0.3333
+Recall@100     : 0.3333
+MRR            : 0.1000
+MAP            : 0.0333
+
+Query: 17_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0909
+MAP            : 0.0584
+
+Query: 17_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.3333
+MRR            : 0.0400
+MAP            : 0.0133
+
+Query: 17_turn_4
+nDCG@10        : 0.3562
+Recall@10      : 1.0000
+Recall@100     : 1.0000
+MRR            : 0.1667
+MAP            : 0.1667
+
+Query: 17_turn_5
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 25_turn_1
+nDCG@10        : 0.5135
+Recall@10      : 0.5000
+Recall@100     : 1.0000
+MRR            : 1.0000
+MAP            : 0.3715
+
+Query: 25_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 25_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 25_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.1429
+MRR            : 0.0909
+MAP            : 0.0130
+
+Query: 25_turn_5
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 28_turn_1
+nDCG@10        : 0.3869
+Recall@10      : 1.0000
+Recall@100     : 1.0000
+MRR            : 0.2000
+MAP            : 0.2000
+
+Query: 28_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 28_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 32_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 32_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 32_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 33_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 33_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 33_turn_3
+nDCG@10        : 0.1934
+Recall@10      : 0.5000
+Recall@100     : 0.5000
+MRR            : 0.1250
+MAP            : 0.0625
+
+Query: 43_turn_1
+nDCG@10        : 0.4441
+Recall@10      : 0.6667
+Recall@100     : 0.6667
+MRR            : 0.5000
+MAP            : 0.2500
+
+Query: 43_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 43_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 44_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 44_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 44_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 44_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 47_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 47_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0333
+MAP            : 0.0333
+
+Query: 47_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 47_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0189
+MAP            : 0.0200
+
+Query: 47_turn_5
+nDCG@10        : 0.3562
+Recall@10      : 1.0000
+Recall@100     : 1.0000
+MRR            : 0.1667
+MAP            : 0.1667
+
+Query: 47_turn_6
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 52_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 52_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 52_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 52_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 52_turn_5
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 56_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 56_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 56_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 56_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 58_turn_1
+nDCG@10        : 0.2044
+Recall@10      : 0.5000
+Recall@100     : 1.0000
+MRR            : 0.1429
+MAP            : 0.1214
+
+Query: 58_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0370
+MAP            : 0.0370
+
+Query: 58_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.5000
+MRR            : 0.0110
+MAP            : 0.0055
+
+Query: 58_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0909
+MAP            : 0.0909
+
+Query: 58_turn_5
+nDCG@10        : 0.3869
+Recall@10      : 1.0000
+Recall@100     : 1.0000
+MRR            : 0.2000
+MAP            : 0.2000
+
+Query: 68_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 68_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.3333
+MRR            : 0.0238
+MAP            : 0.0079
+
+Query: 68_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 74_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 74_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 74_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.3333
+MRR            : 0.0213
+MAP            : 0.0071
+
+Query: 74_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0667
+MAP            : 0.0667
+
+Query: 75_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 75_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 75_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0417
+MAP            : 0.0417
+
+Query: 78_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0769
+MAP            : 0.0769
+
+Query: 78_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 78_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 78_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 85_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.5000
+MRR            : 0.0455
+MAP            : 0.0227
+
+Query: 85_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0159
+MAP            : 0.0159
+
+Query: 85_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 85_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0208
+MAP            : 0.0208
+
+Query: 99_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0909
+MAP            : 0.0955
+
+Query: 99_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 99_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 99_turn_4
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 99_turn_5
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 99_turn_6
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 99_turn_7
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 99_turn_8
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 102_turn_1
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 102_turn_2
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 0.0000
+MRR            : 0.0000
+MAP            : 0.0000
+
+Query: 102_turn_3
+nDCG@10        : 0.0000
+Recall@10      : 0.0000
+Recall@100     : 1.0000
+MRR            : 0.0278
+MAP            : 0.0278

@@ -1,0 +1,542 @@
+Folder PATH listing for volume New Volume
+Volume serial number is DBB9-C000
+D:\IE212\IE212-RAG\RETECO_DATA
+³   .gitattributes
+³   README.md
+³   split_manifest.json
+³   
+ÃÄÄÄ.cache
+³   ÀÄÄÄhuggingface
+³       ³   .gitignore
+³       ³   CACHEDIR.TAG
+³       ³   
+³       ÃÄÄÄdownload
+³       ³   ³   .gitattributes.metadata
+³       ³   ³   README.md.metadata
+³       ³   ³   split_manifest.json.metadata
+³       ³   ³   
+³       ³   ÃÄÄÄtrack1_tempo
+³       ³   ³   ÃÄÄÄbitcoin
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄcardano
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄeconomics
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄgenealogy
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄhistory
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄhsm
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄiota
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄlaw
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄmonero
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄpolitics
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄquant
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÃÄÄÄtravel
+³       ³   ³   ³       documents.jsonl.metadata
+³       ³   ³   ³       duplicate_map.json.metadata
+³       ³   ³   ³       examples_dev.jsonl.metadata
+³       ³   ³   ³       examples_train.jsonl.metadata
+³       ³   ³   ³       guidance_dev.jsonl.metadata
+³       ³   ³   ³       guidance_train.jsonl.metadata
+³       ³   ³   ³       qrels_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_dev.txt.metadata
+³       ³   ³   ³       qrels_steps_train.txt.metadata
+³       ³   ³   ³       qrels_train.txt.metadata
+³       ³   ³   ³       steps_dev.jsonl.metadata
+³       ³   ³   ³       steps_train.jsonl.metadata
+³       ³   ³   ³       
+³       ³   ³   ÀÄÄÄworkplace
+³       ³   ³           documents.jsonl.metadata
+³       ³   ³           duplicate_map.json.metadata
+³       ³   ³           examples_dev.jsonl.metadata
+³       ³   ³           examples_train.jsonl.metadata
+³       ³   ³           guidance_dev.jsonl.metadata
+³       ³   ³           guidance_train.jsonl.metadata
+³       ³   ³           qrels_dev.txt.metadata
+³       ³   ³           qrels_steps_dev.txt.metadata
+³       ³   ³           qrels_steps_train.txt.metadata
+³       ³   ³           qrels_train.txt.metadata
+³       ³   ³           steps_dev.jsonl.metadata
+³       ³   ³           steps_train.jsonl.metadata
+³       ³   ³           
+³       ³   ÀÄÄÄtrack2_recor
+³       ³       ÃÄÄÄbiology
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄdrones
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄearth_science
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄeconomics
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄhardware
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄlaw
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄmedicalsciences
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄpolitics
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄpsychology
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÃÄÄÄrobotics
+³       ³       ³       benchmark_dev.json.metadata
+³       ³       ³       benchmark_train.json.metadata
+³       ³       ³       documents.jsonl.metadata
+³       ³       ³       qrels_dev.txt.metadata
+³       ³       ³       qrels_train.txt.metadata
+³       ³       ³       
+³       ³       ÀÄÄÄsustainable_living
+³       ³               benchmark_dev.json.metadata
+³       ³               benchmark_train.json.metadata
+³       ³               documents.jsonl.metadata
+³       ³               qrels_dev.txt.metadata
+³       ³               qrels_train.txt.metadata
+³       ³               
+³       ÀÄÄÄtrees
+³               c21e10ba8aa60eaa201f60fc4604364469c5ec17.json
+³               
+ÃÄÄÄtrack1_tempo
+³   ÃÄÄÄbitcoin
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄcardano
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄeconomics
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄgenealogy
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄhistory
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄhsm
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄiota
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄlaw
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄmonero
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄpolitics
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄquant
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÃÄÄÄtravel
+³   ³       documents.jsonl
+³   ³       duplicate_map.json
+³   ³       examples_dev.jsonl
+³   ³       examples_train.jsonl
+³   ³       guidance_dev.jsonl
+³   ³       guidance_train.jsonl
+³   ³       qrels_dev.txt
+³   ³       qrels_steps_dev.txt
+³   ³       qrels_steps_train.txt
+³   ³       qrels_train.txt
+³   ³       steps_dev.jsonl
+³   ³       steps_train.jsonl
+³   ³       
+³   ÀÄÄÄworkplace
+³           documents.jsonl
+³           duplicate_map.json
+³           examples_dev.jsonl
+³           examples_train.jsonl
+³           guidance_dev.jsonl
+³           guidance_train.jsonl
+³           qrels_dev.txt
+³           qrels_steps_dev.txt
+³           qrels_steps_train.txt
+³           qrels_train.txt
+³           steps_dev.jsonl
+³           steps_train.jsonl
+³           
+ÀÄÄÄtrack2_recor
+    ÃÄÄÄbiology
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄdrones
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄearth_science
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄeconomics
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄhardware
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄlaw
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄmedicalsciences
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄpolitics
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄpsychology
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÃÄÄÄrobotics
+    ³       benchmark_dev.json
+    ³       benchmark_train.json
+    ³       documents.jsonl
+    ³       qrels_dev.txt
+    ³       qrels_train.txt
+    ³       
+    ÀÄÄÄsustainable_living
+            benchmark_dev.json
+            benchmark_train.json
+            documents.jsonl
+            qrels_dev.txt
+            qrels_train.txt
+            
